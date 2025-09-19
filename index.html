@@ -1,0 +1,127 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Beyond the Bank Account Podcast Guest Application</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 2rem; line-height: 1.5; }
+    h1 { margin-bottom: 0.5rem; }
+    p.desc { max-width: 800px; }
+    fieldset { border: 1px solid #ccc; padding: 1rem; margin-bottom: 1.25rem; }
+    legend { font-weight: bold; padding: 0 0.5rem; }
+    label { display: block; margin-top: 0.75rem; font-weight: 600; }
+    input[type="text"], input[type="email"], input[type="tel"], textarea, input[type="url"] {
+      width: 100%; max-width: 700px; padding: 0.5rem; border: 1px solid #bbb; border-radius: 4px;
+    }
+    textarea { min-height: 110px; }
+    .inline { display: inline-block; margin-right: 1rem; }
+    .small { font-size: 0.925rem; color: #333; }
+    .required:after { content:" *"; color: #c00; }
+    .submit { margin-top: 1rem; }
+  </style>
+</head>
+<body>
+  <h1>Beyond the Bank Account Podcast Guest Application</h1>
+  <p class="desc">
+    Thank you for your interest in being a guest on <em>Beyond the Bank Account</em>, hosted by Shara Prophet.
+    This podcast spotlights high-earning professionals, creatives, and leaders who are ready to have honest
+    conversations about the unseen side of wealth—the victories, the struggles, and the inner work it takes
+    to truly sustain success. Please complete this application so we can learn more about you and your story.
+  </p>
+
+  <form action="#" method="post" enctype="multipart/form-data">
+    <fieldset>
+      <legend>Section 1 — Personal &amp; Professional Info</legend>
+      <label class="required">Full Name
+        <input type="text" name="full_name" required />
+      </label>
+      <label class="required">Email Address
+        <input type="email" name="email" required />
+      </label>
+      <label>Phone Number (optional)
+        <input type="tel" name="phone" />
+      </label>
+      <label>Website or Portfolio
+        <input type="url" name="website" placeholder="https://example.com" />
+      </label>
+      <label>LinkedIn / Instagram Handle
+        <input type="text" name="social" placeholder="@yourhandle or profile URL" />
+      </label>
+      <label class="required">Current Profession / Title
+        <input type="text" name="title" required />
+      </label>
+      <label class="required">Industry / Field of Work
+        <input type="text" name="industry" required />
+      </label>
+      <label class="required">Approximate Annual Income Bracket</label>
+        <div>
+          <label class="inline"><input type="radio" name="income_bracket" value="$250,000–$499,999" required /> $250,000 – $499,999</label>
+          <label class="inline"><input type="radio" name="income_bracket" value="$500,000–$999,999" /> $500,000 – $999,999</label>
+          <label class="inline"><input type="radio" name="income_bracket" value="$1M–$5M" /> $1 M – $5 M</label>
+          <label class="inline"><input type="radio" name="income_bracket" value="$5M+" /> $5 M +</label>
+        </div>
+    </fieldset>
+
+    <fieldset>
+      <legend>Section 2 — Your Journey &amp; Story</legend>
+      <label class="required">Briefly describe your journey to financial success.
+        <textarea name="journey" required></textarea>
+      </label>
+      <label class="required">What were some challenges or struggles you faced along the way?
+        <textarea name="challenges" required></textarea>
+      </label>
+      <label class="required">What is one thing people often misunderstand about your success or your industry?
+        <textarea name="misunderstandings" required></textarea>
+      </label>
+      <label class="required">What are some issues you thought success would solve that still come up for you today?
+        <textarea name="still_issues" required></textarea>
+      </label>
+      <label>Have you experienced any emotional, mental, or energetic challenges that come with wealth or success? If yes, please share.
+        <textarea name="emotional_challenges"></textarea>
+      </label>
+    </fieldset>
+
+    <fieldset>
+      <legend>Section 3 — Podcast Fit &amp; Intentions</legend>
+      <label class="required">Why would you like to be a guest on <em>Beyond the Bank Account</em>?
+        <textarea name="why_guest" required></textarea>
+      </label>
+      <label class="required">What message or lesson do you most want to share with listeners?
+        <textarea name="message" required></textarea>
+      </label>
+      <label class="required">If selected, are you comfortable having an open and heart-centered conversation about your personal journey with wealth and success?</label>
+      <div>
+        <label class="inline"><input type="radio" name="comfort_open" value="Yes" required /> Yes</label>
+        <label class="inline"><input type="radio" name="comfort_open" value="No" /> No</label>
+      </div>
+      <label class="required">Are you available to record virtually for about 45 minutes?</label>
+      <div>
+        <label class="inline"><input type="radio" name="available" value="Yes" required /> Yes</label>
+        <label class="inline"><input type="radio" name="available" value="No" /> No</label>
+      </div>
+    </fieldset>
+
+    <fieldset>
+      <legend>Section 4 — Promotion &amp; Consent</legend>
+      <label class="required">Short professional bio (2–3 sentences) for promotional materials
+        <textarea name="bio" required></textarea>
+      </label>
+      <label class="required">Upload a high-resolution headshot (required)
+        <input type="file" name="headshot" accept="image/*" required />
+      </label>
+      <label class="required">Do you give permission for your interview to be recorded, published, and promoted on our platforms?</label>
+      <div>
+        <label class="inline"><input type="radio" name="consent" value="Yes" required /> Yes</label>
+        <label class="inline"><input type="radio" name="consent" value="No" /> No</label>
+      </div>
+    </fieldset>
+
+    <div class="submit">
+      <button type="submit">Submit Application</button>
+      <p class="small">Questions? Email: v.i.p@bemagicschool.org</p>
+    </div>
+  </form>
+</body>
+</html>
